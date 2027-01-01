@@ -1,6 +1,6 @@
 # 👩‍💻 Divyanshi Gautam
 
-### B.Tech (2nd Year) | Banasthali Vidyapith
+### B.Tech (3rd Year) | Banasthali Vidyapith
 🎯 Python Developer | Data Science Enthusiast
 
 ---------------------------------------------------------------------------------------------------------------------
